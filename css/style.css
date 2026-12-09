@@ -954,3 +954,76 @@ footer {
         font-size: 1.05rem;
     }
 }
+
+/* History Card / Accordion Style with Fade-out */
+.history-card {
+    background: #ffffff;
+    padding: 2.5rem;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    margin-bottom: 3rem;
+    cursor: pointer;
+    position: relative;
+    transition: box-shadow 0.2s ease;
+}
+
+.history-card:hover {
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.history-card h2 {
+    font-size: 1.4rem;
+    margin-bottom: 0.8rem;
+    color: #2c3e50;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 0.4rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.history-toggle-icon {
+    font-size: 1.1rem;
+    color: #FF7A00;
+    transition: transform 0.3s ease;
+}
+
+.history-content-wrapper {
+    position: relative;
+    max-height: 4.8em; /* Roughly 2 lines of text */
+    overflow: hidden;
+    transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.history-card.expanded .history-content-wrapper {
+    max-height: 800px; /* Expands to fit content */
+}
+
+.history-fade {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 3em;
+    background: linear-gradient(to bottom, rgba(255,255,255,0), rgba(255,255,255,1));
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+}
+
+.history-card.expanded .history-fade {
+    opacity: 0;
+}
+
+.history-content-wrapper p {
+    margin-bottom: 1rem;
+    color: #444;
+    line-height: 1.6;
+}
+
+.history-toggle-hint {
+    font-size: 0.85rem;
+    color: #FF7A00;
+    font-weight: 600;
+    margin-top: 0.8rem;
+    display: inline-block;
+}

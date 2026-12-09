@@ -178,4 +178,22 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
+    /* ==========================================
+       5. HISTORY CARD ACCORDION TOGGLE
+       ========================================== */
+    const historyCard = document.getElementById('history-card');
+    if (historyCard) {
+        historyCard.addEventListener('click', () => {
+            historyCard.classList.toggle('expanded');
+            const icon = historyCard.querySelector('.history-toggle-icon');
+            const hintUk = historyCard.querySelector('[data-lang="uk"].history-toggle-hint');
+            const hintEn = historyCard.querySelector('[data-lang="en"].history-toggle-hint');
+            const isExpanded = historyCard.classList.contains('expanded');
+
+            if (icon) icon.style.transform = isExpanded ? 'rotate(180deg)' : 'rotate(0deg)';
+            if (hintUk) hintUk.textContent = isExpanded ? 'Натисніть, щоб згорнути ▴' : 'Натисніть, щоб розгорнути ▾';
+            if (hintEn) hintEn.textContent = isExpanded ? 'Click to collapse ▴' : 'Click to expand history ▾';
+        });
+    }
+
 });
