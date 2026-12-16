@@ -1,14 +1,14 @@
 [
   {
     "app": "alphabet-for-kids",
-    "date": "2026-11-26",
-    "commentUkr": "Виправлення в модулі генерації уроків та покращення стабільності.",
-    "commentEng": "Bug fixes in the lesson generation module and performance improvements."
+    "date": "2026-12-16",
+    "commentUkr": "Незначні оновлення UX та виправлення, покращення стабільності.",
+    "commentEng": "Minor UX improvements and bug fixes, performance improvements."
   },
   {
     "app": "narbut-alphabet",
-    "date": "2026-11-26",
-    "commentUkr": "Застосунок опубліковано.",
-    "commentEng": "App publication."
+    "date": "2026-12-09",
+    "commentUkr": "Додано нову сторінку.",
+    "commentEng": "A new page was added."
   }
 ]
