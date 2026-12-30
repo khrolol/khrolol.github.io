@@ -1,9 +1,9 @@
 [
   {
     "app": "alphabet-for-kids",
-    "date": "2026-12-16",
-    "commentUkr": "Незначні оновлення UX та виправлення, покращення стабільності.",
-    "commentEng": "Minor UX improvements and bug fixes, performance improvements."
+    "date": "2026-12-28",
+    "commentUkr": "Додано ProGuard-правила збереження сигнатур GSON TypeToken для усунення помилки обфускації у релізних збірках.",
+    "commentEng": "Added ProGuard keep rules for GSON TypeToken signatures to resolve release build obfuscation errors."
   },
   {
     "app": "narbut-alphabet",
